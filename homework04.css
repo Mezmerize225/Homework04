@@ -1,0 +1,91 @@
+.profpic{
+    width:52px ;
+    height:52px ;
+    background-color: #999999;
+    border-radius: 50%;
+    display: inline-block;
+    position: inherit;
+    left: 12px;
+    top: 12px;
+
+}
+.yourname{
+    display: inline-block;
+    position: inherit;
+    left: 75px;
+    top: 12px;
+}
+#icon1{
+    position: inherit;
+    left: 160px;
+    top: 12px;
+}
+
+.subscribe{
+    width: 124px;
+    height: 39px;
+    background-color: black;
+    color: #ffffff;
+    border-radius: 51px;
+    border: none;
+    position: inherit;
+    left: 361px;
+    top: 12px;
+}
+#dots{
+    left: 499px;
+    top: 20px;
+}
+.text{
+    position: inherit;
+    left: 10px;
+    top: 76px;
+    width: 488px;
+    height: 78px;
+    font-size: 22px;
+}
+
+
+.hashtag{
+    color: #30B3F0;
+    width: 93px;
+    height: 26px;
+    position: inherit;
+    left: 10px;
+    top: 153px;
+    font-size: 22px;
+}
+.img{
+    width: 513.55px;
+    height: 332.72px;
+    background-color: #999999;
+    border-radius: 10px;
+    stroke: black;
+    position: inherit;
+    left: 9.48px;
+    top: 200.5px;
+}
+.text2{
+    position: inherit;
+    left: 8px;
+    top: 556px;
+    font-size: 14px;
+}
+.circle{
+    width: 4px;
+    height: 4px;
+    background-color: black;
+    border-radius: 50%;
+    display: inline-block;
+}
+#table{
+    width: 513.55px;
+    position: inherit;
+    left: 12px;
+    top: 603px;
+    font-size: 14px;
+}
+body{
+    width: 530px;
+    position:absolute;
+}
